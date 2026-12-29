@@ -1,1 +1,1 @@
-# infmasum-collab.github.io
+<div class="logo">MS</div>
